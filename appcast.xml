@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+     xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>GW Course Planner Updates</title>
+        <description>Official updates for GW Course Planner for macOS.</description>
+        <language>en</language>
+
+        <item>
+            <title>GW Course Planner v1.0.1</title>
+            <description>Test release to verify automatic updates.</description>
+
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+
+            <enclosure
+                url="https://github.com/rebelspike/GW-Course-Planner-Releases/releases/download/v1.0.1/GW-Course-Planner-v1.0.1.zip"
+                sparkle:edSignature="mDUOYoWRL0eRu4pPD7Ezkm0V8nast9fwSw/aQS9Mp7/+sE9pN1KMYZbxZz2mQYtGoWYiWd2EqP4dZxbqxBi8Ag=="
+                length="4507640"
+                type="application/octet-stream" />
+        </item>
+    </channel>
+</rss>
