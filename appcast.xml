@@ -1,29 +1,62 @@
-<item>
-    <title>GW Course Planner 2.0.0</title>
+<?xml version="1.0" encoding="utf-8"?>
 
-    <sparkle:version>6</sparkle:version>
-    <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+<rss version="2.0"
+     xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"
+     xmlns:dc="http://purl.org/dc/elements/1.1/">
 
-    <description>
-        <![CDATA[
-            <h2>GW Course Planner v2.0.0</h2>
-            <p>Introducing the Course Discovery Update!</p>
-            <ul>
-                <li>New course-number range searching</li>
-                <li>Support for WID courses such as BADM 4101W</li>
-                <li>Redesigned, more compact sidebar</li>
-                <li>Cancelled course sections can no longer be added</li>
-                <li>Improved search validation and error messages</li>
-            </ul>
-        ]]>
-    </description>
+    <channel>
 
-    <enclosure
-        url="https://github.com/rebelspike/GW-Course-Planner-Releases/releases/download/v2.0.0/GWPlanner-v2.0.0.zip"
-        sparkle:version="6"
-        sparkle:shortVersionString="2.0.0"
-        sparkle:edSignature="1XyhUcYWh0usxOEPQMWICxv1GY7xz04gTiX76vVujMUUOP+wxzSCm7MmZUgo7Kb9dTGyyjPIeCSpVQjEvj7wBg=="
-        length="4686288"
-        type="application/octet-stream"
-    />
-</item>
+        <title>GW Course Planner Updates</title>
+
+        <link>https://github.com/rebelspike/GW-Course-Planner-Releases</link>
+
+        <description>
+            Official software updates for GW Course Planner.
+        </description>
+
+        <language>en</language>
+
+        <item>
+
+            <title>GW Course Planner 2.0.0</title>
+
+            <sparkle:version>6</sparkle:version>
+
+            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+
+            <description>
+                <![CDATA[
+                    <h2>GW Course Planner v2.0.0</h2>
+                    <p>Introducing the Course Discovery Update!</p>
+
+                    <h3>New Features</h3>
+                    <ul>
+                        <li>Course-number range searching</li>
+                        <li>Support for WID courses such as BADM 4101W</li>
+                        <li>Redesigned, more compact sidebar</li>
+                        <li>Improved course search interface</li>
+                    </ul>
+
+                    <h3>Bug Fixes</h3>
+                    <ul>
+                        <li>Cancelled sections can no longer be added</li>
+                        <li>Improved search validation</li>
+                        <li>Fixed searches with an empty starting-number field</li>
+                    </ul>
+                ]]>
+            </description>
+
+            <enclosure
+                url="https://github.com/rebelspike/GW-Course-Planner-Releases/releases/download/v2.0.0/GWPlanner-v2.0.0.zip"
+                sparkle:version="6"
+                sparkle:shortVersionString="2.0.0"
+                sparkle:edSignature="1XyhUcYWh0usxOEPQMWICxv1GY7xz04gTiX76vVujMUUOP+wxzSCm7MmZUgo7Kb9dTGyyjPIeCSpVQjEvj7wBg=="
+                length="4686288"
+                type="application/octet-stream"
+            />
+
+        </item>
+
+    </channel>
+
+</rss>
