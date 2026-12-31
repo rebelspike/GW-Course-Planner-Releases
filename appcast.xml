@@ -18,6 +18,55 @@
 
         <item>
 
+            <title>GW Course Planner 3.0.0</title>
+
+            <sparkle:version>8</sparkle:version>
+
+            <sparkle:shortVersionString>3.0.0</sparkle:shortVersionString>
+
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+
+            <description>
+                <![CDATA[
+<h2>GW Course Planner v3.0.0</h2>
+<p>The Chatbot Update!</p>
+
+<h3>New Features</h3>
+<ul>
+    <li>Registration chatbot: upload your transcript and ask about classes, requirements, your schedule and graduation</li>
+    <li>Classes with a lab or discussion let you pick it, and both are added together. The chatbot tells you if one is missing</li>
+    <li>Add suggested classes or whole schedules from the chat, and remove them again</li>
+    <li>Chat history: start a new chat without losing the last one, and open past chats from the clock button. Chats are named for you, and you can rename them</li>
+    <li>Update your transcript each semester with one click</li>
+    <li>The chatbot runs on your Mac. Your transcript isn't uploaded anywhere</li>
+    <li>Nothing extra to install: the chatbot comes with everything it needs, and repairs itself if a file goes missing</li>
+    <li>Safer by design: the app only connects to GW's websites, GW's sign-in and its own updates</li>
+    <li>Bigger Plan Ahead window that opens in the center of the screen and can be moved</li>
+</ul>
+
+<h3>Bug Fixes</h3>
+<ul>
+    <li>Plan Ahead opens directly instead of stopping at the Registration menu</li>
+    <li>Populate Plan picks the exact subject, so Psychology no longer turns into Forensic Psychology</li>
+    <li>Clicking in the Plan Ahead window no longer interrupts Populate Plan</li>
+    <li>Populate Plan finds sections past the first page of results</li>
+</ul>
+                ]]>
+            </description>
+
+            <enclosure
+                url="https://github.com/rebelspike/GW-Course-Planner-Releases/releases/download/v3.0.0/GWPlanner-v3.0.0.zip"
+                sparkle:version="8"
+                sparkle:shortVersionString="3.0.0"
+                sparkle:edSignature="3TF2yMDjyo25oG9XwEjJFJ4FamUQHMeJwOe/0GtEo1ZaUj4/AIyX5iC4CW9lEqFmyfltLmkqBKrAsv0oGevZAA=="
+                length="75135958"
+                type="application/octet-stream"
+            />
+
+        </item>
+
+        <item>
+
             <title>GW Course Planner 2.0.0</title>
 
             <sparkle:version>6</sparkle:version>
